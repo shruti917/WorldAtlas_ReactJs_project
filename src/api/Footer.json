@@ -1,0 +1,26 @@
+
+  [
+    {
+        "id":1,
+        "image": "https://www.google.com/imgres?q=call%20image&imgurl=https%3A%2F%2Fpng.pngtree.com%2Felement_our%2Fpng%2F20180905%2Fcall-icon-png-png_87589.jpg&imgrefurl=https%3A%2F%2Fpngtree.com%2Fso%2Fphone-call&docid=-bTiMRuhDCENBM&tbnid=rHvGWDvbqdH5KM&vet=12ahUKEwjk7c_woZSPAxWXiK8BHeRhI1sQM3oECD8QAA..i&w=360&h=360&hcb=2&ved=2ahUKEwjk7c_woZSPAxWXiK8BHeRhI1sQM3oECD8QAA",
+      
+        "type": "Email",
+      "value": "support@yourwebsite.com"
+      
+    },
+    {
+        "id":2,
+         "image": "https://www.google.com/imgres?q=call%20image&imgurl=https%3A%2F%2Fpng.pngtree.com%2Felement_our%2Fpng%2F20180905%2Fcall-icon-png-png_87589.jpg&imgrefurl=https%3A%2F%2Fpngtree.com%2Fso%2Fphone-call&docid=-bTiMRuhDCENBM&tbnid=rHvGWDvbqdH5KM&vet=12ahUKEwjk7c_woZSPAxWXiK8BHeRhI1sQM3oECD8QAA..i&w=360&h=360&hcb=2&ved=2ahUKEwjk7c_woZSPAxWXiK8BHeRhI1sQM3oECD8QAA",
+      
+      "type": "Phone",
+      "value": "+91-9876543210"
+     
+    },
+    {
+        "id":3,
+         "image": "https://www.google.com/imgres?q=call%20image&imgurl=https%3A%2F%2Fpng.pngtree.com%2Felement_our%2Fpng%2F20180905%2Fcall-icon-png-png_87589.jpg&imgrefurl=https%3A%2F%2Fpngtree.com%2Fso%2Fphone-call&docid=-bTiMRuhDCENBM&tbnid=rHvGWDvbqdH5KM&vet=12ahUKEwjk7c_woZSPAxWXiK8BHeRhI1sQM3oECD8QAA..i&w=360&h=360&hcb=2&ved=2ahUKEwjk7c_woZSPAxWXiK8BHeRhI1sQM3oECD8QAA",
+      
+      "type": "Address",
+      "value": "123 Innovation Street, Bangalore, India"}
+  ]
+

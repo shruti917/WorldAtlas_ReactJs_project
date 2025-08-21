@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "country_name": "India",
+    "capital": "New Delhi",
+    "interesting_fact": "India is the world's largest democracy and is home to the Kumbh Mela gathering, visible from space."
+  },
+  {
+    "id": 2,
+    "country_name": "Japan",
+    "capital": "Tokyo",
+    "interesting_fact": "Tokyo is the most populous metropolitan area in the world, with over 37 million people."
+  },
+  {
+    "id": 3,
+    "country_name": "Egypt",
+    "capital": "Cairo",
+    "interesting_fact": "Cairo is near the Great Pyramid of Giza, the last of the Seven Wonders of the Ancient World still standing."
+  },
+  {
+    "id": 4,
+    "country_name": "Brazil",
+    "capital": "Brasília",
+    "interesting_fact": "Brasília was built in just 41 months and shaped like an airplane when viewed from above."
+  },
+  {
+    "id": 5,
+    "country_name": "Australia",
+    "capital": "Canberra",
+    "interesting_fact": "Canberra was chosen as the capital as a compromise between rival cities Sydney and Melbourne."
+  },
+  {
+    "id": 6,
+    "country_name": "France",
+    "capital": "Paris",
+    "interesting_fact": "Paris is nicknamed the 'City of Light' because it was one of the first cities to use street lighting."
+  },
+  {
+    "id": 7,
+    "country_name": "Kenya",
+    "capital": "Nairobi",
+    "interesting_fact": "Nairobi is known as the 'Safari Capital of the World' and is the only city with a national park within its boundaries."
+  },
+  {
+    "id": 8,
+    "country_name": "Canada",
+    "capital": "Ottawa",
+    "interesting_fact": "Ottawa is one of the coldest capitals in the world, with winter temperatures often below -20°C."
+  },
+  {
+    "id": 9,
+    "country_name": "Italy",
+    "capital": "Rome",
+    "interesting_fact": "Rome has a country inside it—the Vatican City, the smallest country in the world."
+  },
+  {
+    "id": 10,
+    "country_name": "South Africa",
+    "capital": "Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial)",
+    "interesting_fact": "South Africa is the only country in the world with three official capitals."
+  }
+]

@@ -1,0 +1,5 @@
+.Country_card_grid{
+    display: grid;
+    grid-template-columns: repeat(4, 23rem);
+    row-gap: 20px;
+}

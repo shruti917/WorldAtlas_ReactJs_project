@@ -1,0 +1,32 @@
+.section_main{
+    margin-left: 2%;
+}
+
+.section{
+  display: grid;
+  grid-template-columns: auto auto auto auto ;
+  grid-template-rows: auto auto auto ;
+  gap: 25px
+
+}
+
+.Interest_heading  h2{
+    display: flex;
+    width: 100vw;
+    justify-content: center;
+}
+
+.box{
+    width: 300px;
+    height: auto;
+    background-color: rgb(100, 98, 96);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+}
+
+.box h3{
+    text-align: center;
+}

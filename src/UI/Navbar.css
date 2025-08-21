@@ -1,0 +1,37 @@
+.container{
+    width: 100vw;
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(221, 208, 208);
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 20px;
+
+}
+
+.cont-left{
+    align-self: center;
+}
+.cont-left h1{
+    text-shadow: 2px 2px 5px black ;
+}
+
+.cont-right {
+    align-self: center;
+    
+
+}
+
+.nav{
+margin-left: 20px;
+
+color: black;
+font-size: larger;
+font-weight: 700;
+}
+
+.nav:hover{
+text-decoration-color: rgb(86, 222, 58);
+ text-shadow: 2px 2px 5px black ;
+}

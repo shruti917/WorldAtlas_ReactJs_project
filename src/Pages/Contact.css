@@ -1,0 +1,31 @@
+.section-contact{
+width:  100vw;
+height: 80vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.input-box-contact input{
+display: flex;
+margin-bottom: 20px;
+width: 30vw;
+height: 5vh;
+border-radius: 10px;
+
+}
+
+.section-contact textarea{
+width: 30vw;
+height: 15vh;
+border-radius: 10px;
+margin-bottom: 20px;
+}
+
+#btn-submit{
+    width: 10%;
+    height: 5%;
+    border-radius: 10px;
+
+}

@@ -1,0 +1,28 @@
+.image_countryDetails{
+    width: 30vw;
+    height: 50vh;
+    border: 5px solid beige;
+   
+    box-shadow: 10px 10px 7px 9px rgb(167, 166, 166);
+
+}
+
+.country_details{
+    display: flex;
+    width: 100vw;
+    height: 80vh;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+
+}
+
+
+.btn-CountryDetails{
+  display: grid;
+  justify-self: end;
+    width: 10%;
+    height: 10%;
+    border-radius: 3px;
+    border: 4px solid white;
+}

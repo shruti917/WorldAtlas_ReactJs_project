@@ -1,0 +1,37 @@
+.Country_card{
+    width: 300px;
+    height: 70vh;
+    
+   
+    border: 2px solid black;
+    margin: 0%;
+    padding: 0%;
+    border-radius: 20px;
+    background-color: rgb(75, 73, 73);
+}
+
+.image_country{
+    width: 100%;
+    height: fit-content;
+    max-height: 47%;
+       border: 2px solid wheat;
+     border-radius: 20px;
+     display: flex;
+     
+}
+li{
+    list-style-type: none;
+}
+
+.btn-CountryCard{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.card-desc{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 0.1px;
+}
